@@ -1,0 +1,11 @@
+{
+  "name": "Kali Purple Desktop",
+  "image": "kalilinux/kali-rolling",
+  "features": {},
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "postStartCommand": "bash .devcontainer/start-desktop.sh",
+  "forwardPorts": [6080, 5901],
+  "portsAttributes": {
+    "6080": { "label": "Kali Desktop (noVNC)", "onAutoForward": "openBrowser" }
+  }
+}
